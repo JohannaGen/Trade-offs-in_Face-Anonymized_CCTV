@@ -1,0 +1,7 @@
+strength,split,frames
+weak,train,3741
+weak,test,1575
+medium,train,3741
+medium,test,1575
+strong,train,3741
+strong,test,1575

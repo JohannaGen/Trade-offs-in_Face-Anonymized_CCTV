@@ -1,0 +1,1261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>2</id>
+      <name>MOT17 - Test Face Annotations</name>
+      <size>50</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-12-07 17:01:12.197449+00:00</created>
+      <updated>2026-12-07 18:28:09.141739+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>49</stop_frame>
+      <frame_filter>step=1</frame_filter>
+      <segments>
+        <segment>
+          <id>2</id>
+          <start>0</start>
+          <stop>49</stop>
+          <url>http://localhost:8081/api/tasks/2/dataset/export/api/jobs/2</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>fanny</username>
+        <email>fanny.ingrid.nyberg@gmail.com</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>face</name>
+          <color>#3df53d</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+    <dumped>2026-12-07 18:29:15.396941+00:00</dumped>
+  </meta>
+  <image id="0" name="MOT17-04-FRCNN_000106.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="532.11" ytl="237.02" xbr="551.13" ybr="260.47" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="556.84" ytl="225.60" xbr="577.12" ybr="249.06" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="500.42" ytl="157.77" xbr="518.17" ybr="178.69" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="715.32" ytl="188.20" xbr="730.54" ybr="209.76" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="831.33" ytl="206.59" xbr="847.82" ybr="226.87" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="965.00" ytl="211.34" xbr="974.78" ybr="231.26" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="870.98" ytl="226.72" xbr="879.71" ybr="246.29" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1181.41" ytl="157.04" xbr="1195.72" ybr="175.16" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1391.19" ytl="581.36" xbr="1412.17" ybr="604.25" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1400.35" ytl="199.20" xbr="1412.33" ybr="215.67" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="663.57" ytl="771.90" xbr="674.87" ybr="796.37" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="366.14" ytl="113.46" xbr="378.55" ybr="133.31" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="341.95" ytl="97.95" xbr="356.84" ybr="115.94" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="502.01" ytl="45.22" xbr="516.90" ybr="64.45" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="551.64" ytl="75.00" xbr="568.39" ybr="91.75" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="293.45" ytl="101.61" xbr="300.65" ybr="119.01" z_order="0">
+    </box>
+  </image>
+  <image id="1" name="MOT17-04-FRCNN_000141.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="1393.14" ytl="580.66" xbr="1413.95" ybr="606.32" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1069.87" ytl="147.76" xbr="1079.50" ybr="165.32" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1194.50" ytl="173.82" xbr="1204.13" ybr="192.51" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1320.26" ytl="185.71" xbr="1333.29" ybr="206.67" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1244.35" ytl="35.60" xbr="1256.81" ybr="52.02" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1068.21" ytl="943.97" xbr="1081.76" ybr="967.82" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="660.52" ytl="769.72" xbr="675.36" ybr="797.29" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="901.41" ytl="213.59" xbr="911.76" ybr="234.29" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="825.49" ytl="256.72" xbr="840.16" ybr="274.84" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="796.16" ytl="246.37" xbr="811.69" ybr="264.48" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="596.02" ytl="255.86" xbr="615.86" ybr="279.15" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="560.65" ytl="266.21" xbr="573.59" ybr="291.23" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="505.43" ytl="192.02" xbr="520.10" ybr="210.13" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="554.61" ytl="73.83" xbr="568.41" ybr="89.36" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="474.98" ytl="42.76" xbr="482.92" ybr="57.51" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="288.32" ytl="103.47" xbr="302.50" ybr="121.05" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="352.43" ytl="99.49" xbr="364.34" ybr="117.65" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="363.21" ytl="113.68" xbr="377.39" ybr="132.40" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="304.77" ytl="88.15" xbr="320.66" ybr="106.87" z_order="0">
+    </box>
+  </image>
+  <image id="2" name="MOT17-04-FRCNN_000176.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="15.92" ytl="626.00" xbr="35.23" ybr="654.40" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="662.24" ytl="767.99" xbr="675.87" ybr="795.25" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="562.28" ytl="298.87" xbr="577.05" ybr="322.72" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="538.43" ytl="232.99" xbr="552.06" ybr="251.16" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="771.28" ytl="275.02" xbr="788.32" ybr="297.73" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="811.04" ytl="293.19" xbr="824.67" ybr="311.37" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="964.31" ytl="130.41" xbr="975.96" ybr="150.13" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1264.53" ytl="163.57" xbr="1277.97" ybr="185.98" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1243.92" ytl="36.31" xbr="1256.47" ybr="54.24" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1010.91" ytl="928.01" xbr="1032.42" ybr="960.28" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1391.79" ytl="582.09" xbr="1415.09" ybr="604.49" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="552.96" ytl="72.16" xbr="567.30" ybr="90.08" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="427.50" ytl="45.27" xbr="440.94" ybr="65.89" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="341.46" ytl="99.94" xbr="359.39" ybr="117.87" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="366.56" ytl="112.49" xbr="380.00" ybr="134.00" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="279.63" ytl="107.11" xbr="296.65" ybr="126.83" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="293.78" ytl="79.71" xbr="307.38" ybr="95.94" z_order="0">
+    </box>
+  </image>
+  <image id="3" name="MOT17-04-FRCNN_000211.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="132.79" ytl="672.79" xbr="154.43" ybr="699.84" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="53.00" ytl="625.46" xbr="71.93" ybr="652.51" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="132.79" ytl="559.19" xbr="147.67" ybr="583.54" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="545.55" ytl="332.54" xbr="560.75" ybr="355.92" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="622.73" ytl="337.21" xbr="637.35" ybr="358.26" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="593.50" ytl="272.31" xbr="608.12" ybr="292.77" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="795.23" ytl="310.32" xbr="809.85" ybr="333.70" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="830.31" ytl="327.27" xbr="844.93" ybr="347.15" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1386.59" ytl="577.03" xbr="1405.11" ybr="604.68" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="966.06" ytl="928.10" xbr="981.89" ybr="960.78" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="665.26" ytl="771.42" xbr="675.23" ybr="797.39" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1219.32" ytl="140.79" xbr="1233.59" ybr="160.65" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1025.03" ytl="137.06" xbr="1034.34" ybr="154.45" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1244.77" ytl="38.99" xbr="1255.32" ybr="53.89" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="865.50" ytl="117.20" xbr="877.29" ybr="137.06" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="540.23" ytl="132.10" xbr="555.13" ybr="151.96" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="553.89" ytl="73.75" xbr="569.41" ybr="90.51" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="384.06" ytl="44.56" xbr="397.79" ybr="63.87" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="368.61" ytl="114.09" xbr="381.48" ybr="132.55" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="346.72" ytl="101.21" xbr="359.16" ybr="119.67" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="297.36" ytl="106.36" xbr="305.51" ybr="123.53" z_order="0">
+    </box>
+  </image>
+  <image id="4" name="MOT17-04-FRCNN_000246.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="236.59" ytl="737.44" xbr="256.91" ybr="768.51" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="204.32" ytl="669.32" xbr="225.84" ybr="699.19" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="155.33" ytl="578.49" xbr="173.25" ybr="604.79" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="939.28" ytl="921.47" xbr="960.79" ybr="951.35" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="524.85" ytl="372.06" xbr="542.75" ybr="395.07" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="604.09" ytl="378.45" xbr="621.35" ybr="400.82" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="871.85" ytl="358.64" xbr="885.27" ybr="378.45" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="826.48" ytl="347.14" xbr="839.26" ybr="367.59" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1421.78" ytl="579.74" xbr="1439.54" ybr="605.20" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1624.68" ytl="11.54" xbr="1638.93" ybr="30.12" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1244.86" ytl="38.18" xbr="1256.63" ybr="56.15" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="784.49" ytl="105.10" xbr="799.36" ybr="124.92" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="532.93" ytl="124.92" xbr="547.80" ybr="145.37" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="547.80" ytl="71.02" xbr="561.44" ybr="87.13" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="375.77" ytl="3.92" xbr="388.78" ybr="22.71" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="362.04" ytl="53.06" xbr="376.86" ybr="71.12" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="343.25" ytl="104.72" xbr="357.34" ybr="118.81" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="298.73" ytl="100.08" xbr="314.73" ybr="117.31" z_order="0">
+    </box>
+  </image>
+  <image id="5" name="MOT17-04-FRCNN_000281.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="305.00" ytl="810.73" xbr="329.44" ybr="839.54" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="572.14" ytl="423.99" xbr="589.60" ybr="449.31" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="499.68" ytl="411.77" xbr="515.40" ybr="437.09" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="899.03" ytl="396.21" xbr="913.16" ybr="416.33" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="785.58" ytl="346.98" xbr="797.99" ybr="367.53" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1484.71" ytl="589.08" xbr="1503.30" ybr="616.97" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="965.92" ytl="942.27" xbr="987.89" ybr="972.68" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1678.92" ytl="34.64" xbr="1693.31" ybr="54.06" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1244.50" ytl="38.16" xbr="1256.56" ybr="53.79" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="754.16" ytl="112.29" xbr="766.21" ybr="127.03" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="547.11" ytl="72.03" xbr="554.40" ybr="87.07" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="413.10" ytl="26.25" xbr="427.87" ybr="45.25" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="332.98" ytl="62.29" xbr="346.28" ybr="78.54" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="292.35" ytl="80.02" xbr="305.28" ybr="97.38" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="346.28" ytl="99.96" xbr="360.31" ybr="115.84" z_order="0">
+    </box>
+  </image>
+  <image id="6" name="MOT17-04-FRCNN_000316.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="379.00" ytl="895.43" xbr="402.85" ybr="927.95" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="942.70" ytl="922.53" xbr="956.79" ybr="951.80" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1561.68" ytl="612.50" xbr="1584.44" ybr="641.77" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1729.45" ytl="57.39" xbr="1745.06" ybr="76.54" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="463.39" ytl="459.28" xbr="481.48" ybr="482.30" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="546.15" ytl="479.56" xbr="564.24" ybr="502.58" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="911.18" ytl="443.93" xbr="929.82" ybr="463.12" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="876.65" ytl="437.90" xbr="890.36" ybr="458.73" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="917.21" ytl="380.90" xbr="929.27" ybr="401.73" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="375.15" ytl="592.06" xbr="384.79" ybr="616.88" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1244.63" ytl="38.44" xbr="1259.60" ybr="55.43" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="434.38" ytl="50.98" xbr="448.95" ybr="69.59" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="329.21" ytl="53.82" xbr="344.58" ybr="70.00" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="291.19" ytl="81.73" xbr="303.73" ybr="98.31" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="290.38" ytl="117.73" xbr="306.15" ybr="131.89" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="350.24" ytl="102.76" xbr="364.00" ybr="119.35" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="252.51" ytl="118.97" xbr="266.40" ybr="131.82" z_order="0">
+    </box>
+  </image>
+  <image id="7" name="MOT17-04-FRCNN_000351.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="1595.55" ytl="629.84" xbr="1615.80" ybr="663.26" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1774.56" ytl="84.32" xbr="1787.37" ybr="103.25" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1880.93" ytl="72.62" xbr="1890.96" ybr="87.10" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1641.64" ytl="0.00" xbr="1655.80" ybr="8.69" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1244.63" ytl="36.26" xbr="1254.77" ybr="53.43" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="724.15" ytl="15.20" xbr="737.42" ybr="30.02" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="953.78" ytl="949.14" xbr="968.11" ybr="975.28" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="886.85" ytl="466.16" xbr="897.70" ybr="487.87" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="918.90" ytl="481.67" xbr="935.44" ybr="502.35" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1041.41" ytl="419.64" xbr="1053.30" ybr="440.83" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="462.66" ytl="988.55" xbr="487.82" ybr="1020.72" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="498.93" ytl="917.19" xbr="524.08" ybr="942.34" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="500.68" ytl="524.72" xbr="517.06" ybr="549.87" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="429.91" ytl="507.18" xbr="448.63" ybr="531.16" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="254.76" ytl="119.62" xbr="263.09" ybr="134.85" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="371.51" ytl="115.27" xbr="381.66" ybr="132.31" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="366.07" ytl="105.11" xbr="374.05" ybr="119.62" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="268.53" ytl="88.07" xbr="284.85" ybr="107.29" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="288.11" ytl="80.10" xbr="301.17" ybr="97.50" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="351.93" ytl="54.35" xbr="364.98" ybr="72.84" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="442.21" ytl="72.12" xbr="455.99" ybr="88.44" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="547.37" ytl="72.48" xbr="560.42" ybr="86.26" z_order="0">
+    </box>
+  </image>
+  <image id="8" name="MOT17-04-FRCNN_000386.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="591.26" ytl="1014.34" xbr="616.78" ybr="1048.73" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="368.17" ytl="557.34" xbr="386.80" ybr="582.87" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="460.62" ytl="578.04" xbr="482.01" ybr="604.95" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="879.39" ytl="508.36" xbr="897.33" ybr="533.89" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="936.65" ytl="522.85" xbr="952.52" ybr="545.62" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1153.28" ytl="464.21" xbr="1165.70" ybr="485.59" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1619.11" ytl="639.34" xbr="1631.13" ybr="666.72" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1795.42" ytl="109.75" xbr="1804.10" ybr="130.45" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1663.19" ytl="36.29" xbr="1679.22" ybr="55.65" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1823.47" ytl="72.35" xbr="1836.82" ybr="91.05" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="442.84" ytl="87.05" xbr="455.97" ybr="103.33" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="552.08" ytl="76.02" xbr="565.21" ybr="90.73" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="334.09" ytl="63.15" xbr="345.92" ybr="79.26" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="354.80" ytl="98.65" xbr="369.60" ybr="114.11" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="270.96" ytl="92.08" xbr="287.73" ybr="111.48" z_order="0">
+    </box>
+  </image>
+  <image id="9" name="MOT17-04-FRCNN_000421.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="324.17" ytl="616.62" xbr="344.53" ybr="638.62" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="408.68" ytl="637.30" xbr="431.82" ybr="661.26" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="768.09" ytl="566.24" xbr="779.66" ybr="592.68" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="888.72" ytl="562.94" xbr="906.90" ybr="584.42" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="966.39" ytl="578.64" xbr="983.74" ybr="600.94" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1300.03" ytl="514.26" xbr="1311.37" ybr="535.91" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="980.06" ytl="954.25" xbr="990.60" ybr="975.96" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1613.96" ytl="625.28" xbr="1623.41" ybr="647.57" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1697.64" ytl="79.76" xbr="1710.99" ybr="95.02" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1828.26" ytl="76.90" xbr="1840.18" ybr="93.59" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="446.03" ytl="111.99" xbr="459.14" ybr="129.97" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="560.17" ytl="84.79" xbr="573.77" ybr="98.88" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="335.77" ytl="63.91" xbr="347.43" ybr="81.88" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="346.45" ytl="98.39" xbr="360.05" ybr="113.45" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="294.97" ytl="88.19" xbr="310.51" ybr="109.08" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="264.37" ytl="119.77" xbr="277.48" ybr="132.88" z_order="0">
+    </box>
+  </image>
+  <image id="10" name="MOT17-04-FRCNN_000456.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="285.87" ytl="679.12" xbr="306.39" ybr="705.24" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="361.42" ytl="701.51" xbr="384.74" ybr="732.29" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1042.63" ytl="937.37" xbr="1055.34" ybr="963.45" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="829.96" ytl="592.94" xbr="850.02" ybr="620.36" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="922.25" ytl="615.68" xbr="943.65" ybr="640.42" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="995.15" ytl="630.39" xbr="1010.53" ybr="654.47" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1480.02" ytl="552.81" xbr="1491.39" ybr="574.21" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1572.98" ytl="619.69" xbr="1585.69" ybr="645.77" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1754.30" ytl="167.63" xbr="1762.20" ybr="186.05" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1760.00" ytl="134.31" xbr="1774.47" ybr="151.41" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1244.60" ytl="35.45" xbr="1251.96" ybr="51.40" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="732.12" ytl="96.08" xbr="742.74" ybr="114.75" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="807.15" ytl="160.49" xbr="815.93" ybr="173.67" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="443.79" ytl="138.79" xbr="455.58" ybr="156.77" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="540.97" ytl="85.98" xbr="555.58" ybr="102.84" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="386.48" ytl="11.83" xbr="398.84" ybr="27.56" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="339.86" ytl="61.83" xbr="351.65" ybr="80.93" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="279.18" ytl="93.85" xbr="294.91" ybr="112.95" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="266.26" ytl="126.43" xbr="281.99" ybr="134.86" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="540.41" ytl="60.14" xbr="555.58" ybr="77.56" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="430.30" ytl="5.09" xbr="441.54" ybr="19.69" z_order="0">
+    </box>
+  </image>
+  <image id="11" name="MOT17-04-FRCNN_000491.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="250.69" ytl="739.25" xbr="272.87" ybr="768.18" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="324.95" ytl="769.15" xbr="347.13" ybr="800.01" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="838.00" ytl="613.88" xbr="860.19" ybr="642.81" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="950.84" ytl="676.57" xbr="971.09" ybr="698.75" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1032.81" ytl="685.25" xbr="1048.24" ybr="711.28" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1577.50" ytl="608.41" xbr="1589.43" ybr="635.60" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1655.73" ytl="593.83" xbr="1667.67" ybr="617.70" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1732.64" ytl="469.18" xbr="1744.58" ybr="488.41" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1760.49" ytl="188.72" xbr="1776.40" ybr="210.60" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1850.66" ytl="184.08" xbr="1867.90" ybr="201.98" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1244.65" ytl="36.74" xbr="1255.68" ybr="51.74" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="819.04" ytl="151.48" xbr="831.38" ybr="168.39" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="734.46" ytl="96.16" xbr="744.98" ybr="115.82" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="427.71" ytl="168.53" xbr="441.33" ybr="189.43" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="527.87" ytl="98.03" xbr="540.51" ybr="117.48" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="567.25" ytl="68.86" xbr="577.94" ybr="87.34" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="290.06" ytl="94.91" xbr="305.35" ybr="113.74" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="372.40" ytl="30.61" xbr="384.94" ybr="46.30" z_order="0">
+    </box>
+  </image>
+  <image id="12" name="MOT17-04-FRCNN_000525.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="232.11" ytl="804.32" xbr="252.15" ybr="832.95" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="293.18" ytl="837.72" xbr="313.22" ybr="866.35" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1046.47" ytl="946.72" xbr="1054.90" ybr="971.23" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1074.82" ytl="750.57" xbr="1092.44" ybr="777.39" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="989.78" ytl="736.02" xbr="1010.46" ybr="760.54" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="835.01" ytl="616.49" xbr="846.50" ybr="641.78" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1594.51" ytl="605.07" xbr="1607.00" ybr="633.93" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1805.17" ytl="653.44" xbr="1820.77" ybr="679.96" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1743.53" ytl="464.63" xbr="1759.13" ybr="490.38" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1788.00" ytl="215.75" xbr="1804.39" ybr="236.81" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1903.00" ytl="227.01" xbr="1919.79" ybr="247.40" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1509.22" ytl="1.39" xbr="1523.50" ybr="22.50" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1245.61" ytl="36.27" xbr="1257.49" ybr="51.77" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="765.86" ytl="95.51" xbr="775.40" ybr="109.32" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="539.29" ytl="112.26" xbr="554.10" ybr="128.16" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="402.23" ytl="202.52" xbr="411.95" ybr="221.96" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="295.98" ytl="101.14" xbr="309.63" ybr="118.57" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="372.15" ytl="99.62" xbr="383.90" ybr="110.99" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="379.35" ytl="54.15" xbr="392.23" ybr="69.30" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="418.76" ytl="46.57" xbr="431.27" ybr="57.18" z_order="0">
+    </box>
+  </image>
+  <image id="13" name="MOT17-04-FRCNN_000560.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="276.41" ytl="908.46" xbr="298.63" ybr="940.09" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="302.05" ytl="857.17" xbr="320.00" ybr="888.80" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1020.95" ytl="953.76" xbr="1032.92" ybr="981.97" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1062.84" ytl="803.32" xbr="1076.52" ybr="828.96" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1123.53" ytl="812.72" xbr="1143.19" ybr="840.93" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1619.33" ytl="598.16" xbr="1635.57" ybr="627.22" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1744.98" ytl="463.95" xbr="1760.37" ybr="487.03" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1840.72" ytl="245.97" xbr="1856.11" ybr="269.91" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1509.91" ytl="11.75" xbr="1524.44" ybr="28.00" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1244.91" ytl="37.40" xbr="1258.59" ybr="52.79" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="768.77" ytl="85.83" xbr="781.75" ybr="101.52" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="639.46" ytl="72.84" xbr="650.82" ybr="90.69" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="393.24" ytl="235.15" xbr="406.65" ybr="255.51" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="552.17" ytl="123.90" xbr="561.11" ybr="139.79" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="388.27" ytl="73.73" xbr="400.69" ybr="88.63" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="362.39" ytl="102.93" xbr="368.49" ybr="119.21" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="299.99" ytl="101.91" xbr="314.57" ybr="122.60" z_order="0">
+    </box>
+  </image>
+  <image id="14" name="MOT17-04-FRCNN_000595.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="273.68" ytl="991.82" xbr="303.43" ybr="1026.45" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="360.56" ytl="926.36" xbr="383.17" ybr="959.69" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1000.00" ytl="953.78" xbr="1014.81" ybr="981.74" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1125.83" ytl="878.12" xbr="1141.46" ybr="901.97" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1189.98" ytl="883.88" xbr="1208.89" ybr="911.02" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1623.39" ytl="610.01" xbr="1640.66" ybr="636.33" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1906.30" ytl="278.58" xbr="1919.46" ybr="300.79" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1504.96" ytl="12.12" xbr="1517.30" ybr="30.21" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1247.42" ytl="37.97" xbr="1257.92" ybr="51.98" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="764.17" ytl="86.45" xbr="776.50" ybr="103.71" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="820.88" ytl="67.22" xbr="827.29" ybr="81.52" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="383.52" ytl="273.82" xbr="398.81" ybr="293.54" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="445.16" ytl="84.48" xbr="458.47" ybr="96.31" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="405.22" ytl="92.37" xbr="419.02" ybr="107.16" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="353.45" ytl="102.23" xbr="368.24" ybr="116.53" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="297.73" ytl="85.96" xbr="312.52" ybr="99.76" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="303.15" ytl="109.62" xbr="317.95" ybr="125.40" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="298.22" ytl="135.26" xbr="309.56" ybr="150.55" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="231.17" ytl="114.06" xbr="243.98" ybr="132.30" z_order="0">
+    </box>
+  </image>
+  <image id="15" name="MOT17-04-FRCNN_000630.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="366.87" ytl="1015.54" xbr="393.01" ybr="1044.59" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="953.66" ytl="946.79" xbr="970.12" ybr="978.74" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1168.63" ytl="941.95" xbr="1183.15" ybr="970.03" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1208.33" ytl="946.79" xbr="1218.01" ybr="974.87" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1620.82" ytl="610.78" xbr="1637.29" ybr="633.06" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1501.72" ytl="11.40" xbr="1517.22" ybr="29.80" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1247.06" ytl="35.99" xbr="1259.55" ybr="52.05" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="548.71" ytl="548.71" xbr="563.73" ybr="575.28" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="356.24" ytl="309.31" xbr="372.73" ybr="333.67" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="779.00" ytl="52.59" xbr="793.87" ybr="71.79" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="764.13" ytl="85.42" xbr="773.42" ybr="102.77" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="645.71" ytl="76.82" xbr="652.90" ybr="93.89" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="470.92" ytl="99.29" xbr="484.00" ybr="115.46" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="430.04" ytl="114.11" xbr="443.12" ybr="128.48" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="360.86" ytl="98.39" xbr="372.59" ybr="114.56" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="297.57" ytl="82.21" xbr="311.50" ybr="101.08" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="273.31" ytl="96.59" xbr="290.38" ybr="117.70" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="238.27" ytl="118.60" xbr="249.05" ybr="132.98" z_order="0">
+    </box>
+  </image>
+  <image id="16" name="MOT17-04-FRCNN_000665.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="869.93" ytl="949.71" xbr="887.07" ybr="981.13" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1120.31" ytl="1023.01" xbr="1137.45" ybr="1048.72" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1209.80" ytl="1024.92" xbr="1230.74" ybr="1053.48" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1623.92" ytl="609.84" xbr="1643.91" ybr="633.64" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1505.25" ytl="10.22" xbr="1517.04" ybr="28.56" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="826.52" ytl="152.63" xbr="836.96" ybr="168.51" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="767.51" ytl="81.82" xbr="776.14" ybr="99.52" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="760.70" ytl="54.13" xbr="773.41" ybr="72.74" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="329.49" ytl="347.70" xbr="344.31" ybr="371.61" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="447.57" ytl="130.18" xbr="461.91" ybr="148.34" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="491.08" ytl="123.00" xbr="502.55" ybr="141.17" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="375.86" ytl="5.87" xbr="390.20" ybr="24.52" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="419.84" ytl="6.35" xbr="434.19" ybr="21.65" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="298.66" ytl="80.86" xbr="310.50" ybr="97.88" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="235.74" ytl="116.02" xbr="247.95" ybr="133.78" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="275.71" ytl="104.92" xbr="291.62" ybr="123.05" z_order="0">
+    </box>
+  </image>
+  <image id="17" name="MOT17-04-FRCNN_000700.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="860.14" ytl="949.93" xbr="884.03" ybr="982.24" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1624.25" ytl="607.28" xbr="1640.94" ybr="632.75" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1503.06" ytl="7.46" xbr="1517.99" ybr="31.17" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="809.99" ytl="150.97" xbr="819.16" ybr="165.49" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="765.69" ytl="85.67" xbr="776.00" ybr="101.71" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="755.76" ytl="55.88" xbr="770.27" ybr="72.30" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="412.32" ytl="547.01" xbr="428.67" ybr="571.53" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="313.77" ytl="390.34" xbr="329.67" ybr="414.41" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="451.21" ytl="160.28" xbr="463.30" ybr="176.22" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="496.26" ytl="153.69" xbr="510.00" ybr="170.72" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="378.38" ytl="32.44" xbr="390.19" ybr="49.48" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="424.28" ytl="34.18" xbr="439.58" ybr="48.17" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="273.05" ytl="197.17" xbr="280.04" ybr="220.38" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="288.35" ytl="82.26" xbr="300.58" ybr="98.00" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="232.40" ytl="111.98" xbr="243.76" ybr="129.47" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="351.72" ytl="99.31" xbr="361.34" ybr="117.23" z_order="0">
+    </box>
+  </image>
+  <image id="18" name="MOT17-04-FRCNN_000735.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="465.95" ytl="562.61" xbr="484.90" ybr="592.93" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="856.38" ytl="967.25" xbr="881.01" ybr="997.57" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1622.07" ytl="606.20" xbr="1639.13" ybr="630.84" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1501.72" ytl="16.76" xbr="1516.88" ybr="33.82" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="792.15" ytl="143.74" xbr="806.09" ybr="163.49" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="766.86" ytl="84.34" xbr="777.82" ybr="99.99" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="756.69" ytl="55.39" xbr="769.60" ybr="64.78" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="316.68" ytl="436.41" xbr="336.08" ybr="458.65" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="485.62" ytl="188.43" xbr="496.51" ybr="205.47" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="432.15" ytl="194.58" xbr="448.24" ybr="211.15" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="399.97" ytl="54.98" xbr="413.69" ybr="74.38" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="449.18" ytl="60.19" xbr="463.81" ybr="73.44" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="350.75" ytl="97.57" xbr="361.64" ybr="115.55" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="277.87" ytl="99.94" xbr="296.33" ybr="119.81" z_order="0">
+    </box>
+  </image>
+  <image id="19" name="MOT17-04-FRCNN_000770.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="913.54" ytl="976.68" xbr="936.85" ybr="1009.70" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1624.58" ytl="601.73" xbr="1640.12" ybr="630.87" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1512.87" ytl="22.80" xbr="1527.44" ybr="45.14" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="566.76" ytl="581.33" xbr="586.19" ybr="609.50" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="312.26" ytl="486.14" xbr="334.61" ybr="511.39" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="797.87" ytl="143.13" xbr="807.75" ybr="160.81" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="769.27" ytl="47.46" xbr="782.79" ybr="64.62" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="470.20" ytl="214.13" xbr="482.45" ybr="235.13" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="425.27" ytl="220.55" xbr="439.28" ybr="240.38" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="271.83" ytl="100.36" xbr="288.17" ybr="120.78" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="349.43" ytl="103.86" xbr="357.01" ybr="121.36" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="435.19" ytl="78.77" xbr="448.03" ybr="99.19" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="482.45" ytl="82.86" xbr="497.04" ybr="98.61" z_order="0">
+    </box>
+  </image>
+  <image id="20" name="MOT17-04-FRCNN_000805.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="298.77" ytl="536.15" xbr="321.41" ybr="563.94" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="649.80" ytl="595.86" xbr="667.30" ybr="623.65" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="883.00" ytl="956.96" xbr="894.37" ybr="989.06" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1623.33" ytl="602.96" xbr="1640.48" ybr="631.85" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1500.55" ytl="38.67" xbr="1513.67" ybr="60.08" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="764.06" ytl="48.61" xbr="776.77" ybr="63.20" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="768.29" ytl="85.80" xbr="781.48" ybr="98.98" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="416.44" ytl="254.45" xbr="432.09" ybr="274.67" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="455.56" ytl="245.97" xbr="469.91" ybr="265.54" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="446.43" ytl="105.77" xbr="458.82" ybr="125.33" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="493.39" ytl="114.24" xbr="508.39" ybr="129.89" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="501.21" ytl="92.07" xbr="514.25" ybr="105.77" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="249.79" ytl="67.39" xbr="263.08" ybr="85.99" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="277.04" ytl="103.61" xbr="291.66" ybr="123.21" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="337.18" ytl="89.65" xbr="349.14" ybr="105.27" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="346.15" ytl="100.28" xbr="353.80" ybr="117.23" z_order="0">
+    </box>
+  </image>
+  <image id="21" name="MOT17-04-FRCNN_000840.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="283.78" ytl="595.21" xbr="306.55" ybr="622.32" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="867.17" ytl="961.73" xbr="881.27" ybr="991.00" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1625.14" ytl="607.14" xbr="1646.83" ybr="632.08" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1496.40" ytl="61.33" xbr="1509.94" ybr="83.88" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1673.83" ytl="27.49" xbr="1687.37" ybr="44.79" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="760.68" ytl="47.69" xbr="775.19" ybr="63.52" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="767.27" ytl="87.27" xbr="781.79" ybr="99.15" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="390.56" ytl="291.13" xbr="406.39" ybr="308.29" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="456.53" ytl="278.60" xbr="471.05" ybr="299.05" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="437.40" ytl="134.77" xbr="451.91" ybr="155.22" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="488.86" ytl="144.67" xbr="505.35" ybr="162.48" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="495.46" ytl="117.62" xbr="509.31" ybr="133.45" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="361.18" ytl="178.63" xbr="367.78" ybr="195.71" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="336.73" ytl="68.01" xbr="349.54" ybr="79.65" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="344.10" ytl="97.89" xbr="354.20" ybr="116.14" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="330.52" ytl="87.03" xbr="343.68" ybr="104.49" z_order="0">
+    </box>
+  </image>
+  <image id="22" name="MOT17-04-FRCNN_000875.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="306.31" ytl="650.41" xbr="332.76" ybr="678.98" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="904.02" ytl="957.49" xbr="917.41" ybr="986.63" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1628.49" ytl="607.86" xbr="1644.23" ybr="632.27" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1503.64" ytl="89.00" xbr="1515.68" ybr="107.77" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1601.84" ytl="36.53" xbr="1614.35" ybr="51.45" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1705.33" ytl="57.71" xbr="1719.29" ybr="74.56" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1113.46" ytl="0.82" xbr="1126.55" ybr="13.91" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="761.58" ytl="47.62" xbr="775.47" ybr="62.80" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="768.51" ytl="87.33" xbr="783.23" ybr="100.16" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="378.17" ytl="328.65" xbr="393.37" ybr="347.78" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="442.89" ytl="319.65" xbr="459.21" ybr="338.78" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="329.00" ytl="171.50" xbr="340.44" ybr="190.68" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="361.83" ytl="176.29" xbr="370.68" ybr="195.10" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="431.18" ytl="166.70" xbr="444.46" ybr="185.88" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="490.93" ytl="178.87" xbr="507.53" ybr="194.37" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="349.92" ytl="96.94" xbr="358.98" ybr="113.05" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="401.61" ytl="71.77" xbr="415.03" ybr="84.86" z_order="0">
+    </box>
+  </image>
+  <image id="23" name="MOT17-04-FRCNN_000910.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="335.80" ytl="709.32" xbr="358.21" ybr="737.76" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="911.30" ytl="968.06" xbr="922.55" ybr="998.49" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1627.55" ytl="602.16" xbr="1642.36" ybr="630.90" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1735.58" ytl="96.66" xbr="1748.17" ybr="114.29" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1506.32" ytl="114.92" xbr="1520.81" ybr="132.56" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1622.84" ytl="74.61" xbr="1635.44" ybr="89.10" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1132.02" ytl="37.14" xbr="1147.25" ybr="55.31" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="362.71" ytl="367.71" xbr="381.10" ybr="384.37" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="424.77" ytl="358.51" xbr="438.57" ybr="379.20" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="481.09" ytl="210.82" xbr="496.61" ybr="228.06" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="488.56" ytl="186.11" xbr="504.65" ybr="199.33" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="400.64" ytl="199.90" xbr="412.13" ybr="220.59" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="361.56" ytl="171.75" xbr="370.18" ybr="195.31" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="331.10" ytl="172.32" xbr="348.34" ybr="188.41" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="346.18" ytl="92.86" xbr="357.23" ybr="105.69" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="234.29" ytl="119.23" xbr="247.12" ybr="133.13" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="360.44" ytl="101.42" xbr="368.63" ybr="116.74" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="270.28" ytl="88.59" xbr="283.11" ybr="102.84" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="436.69" ytl="72.91" xbr="450.59" ybr="89.30" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="485.51" ytl="19.10" xbr="498.34" ybr="34.78" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="765.40" ytl="84.43" xbr="781.85" ybr="101.41" z_order="0">
+    </box>
+  </image>
+  <image id="24" name="MOT17-04-FRCNN_000945.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="351.50" ytl="770.66" xbr="372.66" ybr="798.09" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="922.08" ytl="958.76" xbr="933.84" ybr="985.41" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1628.25" ytl="599.80" xbr="1646.28" ybr="628.80" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1654.90" ytl="99.75" xbr="1668.22" ybr="120.13" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1770.90" ytl="136.59" xbr="1784.22" ybr="156.97" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1156.73" ytl="71.72" xbr="1169.92" ybr="89.46" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="766.95" ytl="86.73" xbr="780.60" ybr="99.47" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="779.23" ytl="49.89" xbr="790.15" ybr="65.81" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="361.92" ytl="408.19" xbr="379.37" ybr="429.52" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="415.56" ytl="401.73" xbr="431.72" ybr="421.12" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="374.41" ytl="232.13" xbr="387.05" ybr="250.74" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="444.89" ytl="243.43" xbr="464.17" ybr="260.72" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="496.09" ytl="227.47" xbr="511.38" ybr="247.42" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="334.41" ytl="169.49" xbr="346.22" ybr="187.44" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="452.55" ytl="81.59" xbr="461.05" ybr="97.19" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="495.55" ytl="45.68" xbr="507.84" ybr="63.16" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="277.23" ytl="87.74" xbr="289.99" ybr="102.38" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="341.50" ytl="83.48" xbr="355.20" ybr="101.44" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="357.09" ytl="101.91" xbr="364.18" ybr="116.56" z_order="0">
+    </box>
+  </image>
+  <image id="25" name="MOT17-09-FRCNN_000053.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="258.94" ytl="469.93" xbr="278.84" ybr="494.52" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="566.88" ytl="296.64" xbr="597.33" ybr="354.01" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1349.72" ytl="481.45" xbr="1367.14" ybr="502.04" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1332.29" ytl="543.22" xbr="1347.34" ybr="563.81" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1649.06" ytl="377.71" xbr="1691.03" ybr="427.60" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1849.42" ytl="323.07" xbr="1894.56" ybr="359.50" z_order="0">
+    </box>
+  </image>
+  <image id="26" name="MOT17-09-FRCNN_000071.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="1571.73" ytl="372.56" xbr="1607.73" ybr="424.16" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1797.31" ytl="311.37" xbr="1841.71" ybr="353.36" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1349.27" ytl="481.87" xbr="1369.09" ybr="503.60" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1330.10" ytl="544.50" xbr="1346.72" ybr="564.32" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="449.22" ytl="448.91" xbr="472.24" ybr="477.53" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="279.99" ytl="486.24" xbr="298.66" ybr="511.75" z_order="0">
+    </box>
+  </image>
+  <image id="27" name="MOT17-09-FRCNN_000088.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="1509.52" ytl="360.25" xbr="1560.84" ybr="412.82" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1748.61" ytl="281.38" xbr="1797.43" ybr="335.21" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1345.04" ytl="482.30" xbr="1366.22" ybr="502.31" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1329.74" ytl="544.67" xbr="1343.27" ybr="564.09" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="344.39" ytl="477.86" xbr="366.94" ybr="503.01" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="477.94" ytl="443.17" xbr="505.69" ybr="474.39" z_order="0">
+    </box>
+  </image>
+  <image id="28" name="MOT17-09-FRCNN_000106.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="1401.50" ytl="339.69" xbr="1455.43" ybr="404.86" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1610.49" ytl="258.79" xbr="1675.66" ybr="311.60" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1325.09" ytl="545.31" xbr="1343.07" ybr="566.66" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="506.68" ytl="431.85" xbr="531.71" ybr="461.88" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="380.71" ytl="463.55" xbr="399.06" ybr="491.08" z_order="0">
+    </box>
+  </image>
+  <image id="29" name="MOT17-09-FRCNN_000123.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="1533.30" ytl="219.71" xbr="1605.96" ybr="285.39" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1260.83" ytl="310.54" xbr="1319.51" ybr="385.99" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="485.17" ytl="421.94" xbr="512.72" ybr="455.62" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="382.60" ytl="457.92" xbr="403.26" ybr="487.77" z_order="0">
+    </box>
+  </image>
+  <image id="30" name="MOT17-09-FRCNN_000141.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="1339.02" ytl="547.32" xbr="1357.29" ybr="571.21" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1378.37" ytl="181.90" xbr="1447.24" ybr="249.36" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1139.44" ytl="271.85" xbr="1205.50" ybr="353.36" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="485.43" ytl="410.54" xbr="509.90" ybr="445.78" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="376.77" ytl="433.06" xbr="404.18" ybr="465.36" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="40.03" ytl="307.76" xbr="69.40" ybr="368.45" z_order="0">
+    </box>
+  </image>
+  <image id="31" name="MOT17-09-FRCNN_000158.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="1300.54" ytl="132.82" xbr="1391.39" ybr="214.03" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="901.39" ytl="241.56" xbr="982.60" ybr="339.28" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="503.62" ytl="398.47" xbr="533.90" ybr="441.13" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="257.25" ytl="413.61" xbr="282.02" ybr="464.53" z_order="0">
+    </box>
+  </image>
+  <image id="32" name="MOT17-09-FRCNN_000176.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="442.02" ytl="415.96" xbr="471.13" ybr="464.47" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="612.52" ytl="191.39" xbr="715.10" ybr="310.61" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1043.63" ytl="43.07" xbr="1140.66" ybr="156.74" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1356.01" ytl="550.84" xbr="1376.53" ybr="574.59" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1422.96" ytl="460.13" xbr="1443.48" ybr="489.28" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1433.57" ytl="441.78" xbr="1451.64" ybr="460.13" z_order="0">
+    </box>
+  </image>
+  <image id="33" name="MOT17-09-FRCNN_000193.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="113.58" ytl="139.91" xbr="249.38" ybr="281.97" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="98.96" ytl="275.70" xbr="142.83" ybr="346.74" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="736.15" ytl="0.00" xbr="871.95" ybr="83.50" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="571.52" ytl="404.89" xbr="595.69" ybr="459.27" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="601.73" ytl="392.81" xbr="642.82" ybr="441.14" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1389.86" ytl="546.40" xbr="1408.63" ybr="569.58" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1437.34" ytl="447.02" xbr="1458.31" ybr="479.04" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1510.21" ytl="439.30" xbr="1530.08" ybr="465.79" z_order="0">
+    </box>
+  </image>
+  <image id="34" name="MOT17-09-FRCNN_000211.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="1611.85" ytl="437.54" xbr="1627.73" ybr="464.43" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1481.10" ytl="444.88" xbr="1501.87" ybr="472.98" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1440.77" ytl="543.86" xbr="1462.77" ybr="571.96" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="618.39" ytl="271.36" xbr="656.28" ybr="345.90" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="753.56" ytl="387.79" xbr="777.87" ybr="430.62" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="750.09" ytl="402.45" xbr="765.14" ybr="448.76" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="74.95" ytl="292.01" xbr="136.57" ybr="379.14" z_order="0">
+    </box>
+  </image>
+  <image id="35" name="MOT17-09-FRCNN_000228.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="375.71" ytl="331.17" xbr="407.44" ybr="404.03" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="683.63" ytl="314.71" xbr="708.32" ybr="375.83" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="874.03" ytl="298.26" xbr="906.94" ybr="364.07" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1499.52" ytl="547.67" xbr="1521.48" ybr="572.86" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1529.22" ytl="437.26" xbr="1549.89" ybr="474.71" z_order="0">
+    </box>
+  </image>
+  <image id="36" name="MOT17-09-FRCNN_000246.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="681.69" ytl="350.65" xbr="708.13" ybr="409.53" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="787.43" ytl="339.83" xbr="823.48" ybr="408.32" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="908.80" ytl="326.61" xbr="931.63" ybr="379.49" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1002.52" ytl="391.50" xbr="1016.94" ybr="438.36" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1102.26" ytl="308.59" xbr="1125.09" ybr="368.67" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1610.13" ytl="544.51" xbr="1631.58" ybr="569.74" z_order="0">
+    </box>
+  </image>
+  <image id="37" name="MOT17-09-FRCNN_000263.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="906.60" ytl="361.46" xbr="929.35" ybr="412.66" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1033.17" ytl="335.86" xbr="1060.20" ybr="397.02" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1055.93" ytl="341.55" xbr="1077.26" ybr="389.91" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1107.02" ytl="403.07" xbr="1122.98" ybr="435.75" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1712.08" ytl="535.33" xbr="1734.12" ybr="562.69" z_order="0">
+    </box>
+  </image>
+  <image id="38" name="MOT17-09-FRCNN_000280.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="1184.25" ytl="356.07" xbr="1211.75" ybr="398.38" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1255.11" ytl="347.61" xbr="1281.55" ybr="402.61" z_order="0">
+    </box>
+  </image>
+  <image id="39" name="MOT17-09-FRCNN_000298.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="1298.11" ytl="371.37" xbr="1313.89" ybr="410.36" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1332.46" ytl="406.64" xbr="1345.46" ybr="443.78" z_order="0">
+    </box>
+  </image>
+  <image id="40" name="MOT17-09-FRCNN_000315.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="1229.32" ytl="418.27" xbr="1256.78" ybr="440.74" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1363.28" ytl="380.83" xbr="1385.74" ybr="415.78" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1654.48" ytl="480.68" xbr="1669.46" ybr="512.29" z_order="0">
+    </box>
+  </image>
+  <image id="41" name="MOT17-09-FRCNN_000333.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="1201.52" ytl="401.01" xbr="1228.94" ybr="440.96" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1405.99" ytl="387.69" xbr="1424.79" ybr="424.51" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1645.72" ytl="415.11" xbr="1666.09" ybr="454.28" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1718.58" ytl="540.46" xbr="1738.17" ybr="567.09" z_order="0">
+    </box>
+  </image>
+  <image id="42" name="MOT17-09-FRCNN_000350.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="1185.01" ytl="394.70" xbr="1216.15" ybr="435.44" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1559.01" ytl="397.97" xbr="1574.02" ybr="429.50" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1710.66" ytl="538.36" xbr="1736.18" ybr="568.39" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1727.93" ytl="416.73" xbr="1751.95" ybr="450.52" z_order="0">
+    </box>
+  </image>
+  <image id="43" name="MOT17-09-FRCNN_000368.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="121.75" ytl="258.44" xbr="164.57" ybr="340.79" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1154.38" ytl="367.14" xbr="1185.67" ybr="414.90" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1593.08" ytl="416.30" xbr="1614.19" ybr="450.59" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1633.32" ytl="396.51" xbr="1647.17" ybr="428.83" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1647.83" ytl="422.89" xbr="1666.95" ybr="440.70" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1802.82" ytl="404.42" xbr="1829.87" ybr="435.42" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1781.06" ytl="530.40" xbr="1811.40" ybr="562.72" z_order="0">
+    </box>
+  </image>
+  <image id="44" name="MOT17-09-FRCNN_000385.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="489.62" ytl="319.13" xbr="523.80" ybr="375.42" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1080.71" ytl="351.29" xbr="1114.88" ybr="401.56" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1560.34" ytl="426.97" xbr="1574.43" ybr="455.13" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1713.83" ytl="404.44" xbr="1726.50" ybr="428.38" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1893.36" ytl="383.32" xbr="1920.00" ybr="427.68" z_order="0">
+    </box>
+  </image>
+  <image id="45" name="MOT17-09-FRCNN_000403.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="754.70" ytl="337.92" xbr="789.91" ybr="395.54" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="965.97" ytl="326.72" xbr="1004.38" ybr="389.14" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1241.67" ytl="456.20" xbr="1256.08" ybr="481.58" z_order="0">
+    </box>
+  </image>
+  <image id="46" name="MOT17-09-FRCNN_000420.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="823.02" ytl="292.85" xbr="865.27" ybr="358.00" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1305.68" ytl="454.37" xbr="1323.82" ybr="476.69" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="958.25" ytl="358.75" xbr="974.97" ybr="397.76" z_order="0">
+    </box>
+  </image>
+  <image id="47" name="MOT17-09-FRCNN_000438.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="593.64" ytl="263.83" xbr="658.77" ybr="341.44" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1121.63" ytl="375.86" xbr="1145.08" ybr="416.36" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1211.70" ytl="477.12" xbr="1226.63" ybr="494.71" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1385.45" ytl="456.33" xbr="1397.17" ybr="479.79" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1859.79" ytl="429.15" xbr="1878.97" ybr="454.20" z_order="0">
+    </box>
+  </image>
+  <image id="48" name="MOT17-09-FRCNN_000455.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="266.01" ytl="204.69" xbr="346.77" ybr="300.51" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1269.24" ytl="391.51" xbr="1290.72" ybr="431.54" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1291.61" ytl="470.82" xbr="1304.95" ybr="488.45" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1455.93" ytl="456.06" xbr="1467.36" ybr="478.44" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1771.71" ytl="409.86" xbr="1778.38" ybr="432.72" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1825.06" ytl="403.67" xbr="1839.82" ybr="431.77" z_order="0">
+    </box>
+  </image>
+  <image id="49" name="MOT17-09-FRCNN_000473.jpg" width="1920" height="1080">
+    <box label="face" source="manual" occluded="0" xtl="1178.42" ytl="474.58" xbr="1189.89" ybr="491.78" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1385.65" ytl="394.31" xbr="1401.21" ybr="426.25" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1533.00" ytl="459.35" xbr="1543.97" ybr="478.44" z_order="0">
+    </box>
+    <box label="face" source="manual" occluded="0" xtl="1685.69" ytl="413.07" xbr="1700.00" ybr="442.65" z_order="0">
+    </box>
+  </image>
+</annotations>
