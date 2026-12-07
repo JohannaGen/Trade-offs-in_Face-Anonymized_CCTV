@@ -1,5 +1,8 @@
 # Data
-**/data/**
+**/data
 
 # Storage
 **/.DS_Store
+
+# Local IDE settings
+.vscode/
