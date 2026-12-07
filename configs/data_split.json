@@ -1,0 +1,15 @@
+{
+    "dataset": "Morrison1025/MOT17",
+    "source_folder": "train",
+    "train_sequences": [
+        "MOT17-02-FRCNN",
+        "MOT17-05-FRCNN",
+        "MOT17-10-FRCNN",
+        "MOT17-11-FRCNN",
+        "MOT17-13-FRCNN"
+    ],
+    "test_sequences": [
+        "MOT17-04-FRCNN",
+        "MOT17-09-FRCNN"
+    ]
+}
