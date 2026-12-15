@@ -1,0 +1,46 @@
+{
+    "base_model": "yolo11n.pt",
+    "train_sequences": [
+        "MOT17-02-FRCNN",
+        "MOT17-05-FRCNN",
+        "MOT17-11-FRCNN",
+        "MOT17-13-FRCNN"
+    ],
+    "validation_sequences": [
+        "MOT17-10-FRCNN"
+    ],
+    "blur_strengths": {
+        "weak": 0.1,
+        "medium": 0.2,
+        "strong": 0.4
+    },
+    "blur_assignment": "BLUR_NAMES[frame_id % 3]",
+    "blur_names": [
+        "weak",
+        "medium",
+        "strong"
+    ],
+    "training_image_format": "jpeg",
+    "jpeg_quality": 95,
+    "epochs": 15,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "optimizer": "AdamW",
+    "seed": 30,
+    "patience": 5,
+    "workers": 2,
+    "image_size": 640,
+    "train_minutes": 14.014030615583321,
+    "device": "cuda",
+    "GPU": "Tesla T4",
+    "software_versions": {
+        "torch": "2.14.1+cu130",
+        "ultralytics": "8.4.239",
+        "opencv": "4.14.0",
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "pyyaml": "6.0.4"
+    },
+    "test_image_source": "notebook 02 lossless PNG",
+    "evaluation_timing": "PNG reading and YOLO prediction"
+}
