@@ -57,6 +57,8 @@ Recommended execution order:
 5. `notebooks/05_yolo_finetuning.ipynb` *(GPU recommended)* — applies the frozen YuNet detections (`face_detections.jsonl`) and Gaussian blur function to evaluate pretrained `yolo11n.pt` on blurred test images (**Setup 2**), then fine-tunes `yolo11n.pt` on four blurred training sequences (with `MOT17-10-FRCNN` as validation) and evaluates on the blurred test sequences (**Setup 3**).
 6. `notebooks/06_counting_evaluation.ipynb` — aggregates MAE and RMSE across all seven evaluation configurations and exports the summary table and plots to `results/pedestrian_counting/`.
 
+**Notes on reproducing across sessions:** `configs/face_detection_config.json` already stores the frozen YuNet threshold (`0.30`), so running `01` → `02` generates `face_detections.jsonl` needed by both `03` and `05`. Notebooks `05` and `06` use Google Drive paths to persist intermediate files (`face_detections.jsonl`, per-frame prediction CSVs, and `best.pt`) across Colab sessions; when reproducing in your own environment, update those paths to your own Drive folder or read directly from `/content/results/` within a single Colab session.
+
 ## Main Results
 
 - **Face Blurring Reliability** (`results/face_detection/privacy_results.csv`, 50 test frames, 559 annotated faces): overall face detection recall was **80.9%** (precision **52.7%**, F2 **0.731**) with **82.2%** mean spatial blur coverage (**52.4%** covered ≥ 90%, **39.7%** partially covered, **7.9%** missed).
@@ -64,3 +66,7 @@ Recommended execution order:
   - **Setup 1 (Original Baseline):** MAE **20.08**, RMSE **24.03** (`MOT17-04`: MAE 29.25; `MOT17-09`: MAE 1.73).
   - **Setup 2 (Blurred, Before Fine-Tuning):** MAE **20.04** (weak), **19.97** (medium), **19.99** (strong); RMSE **23.91–23.99**.
   - **Setup 3 (Blurred, After Fine-Tuning):** MAE **21.14** (weak), **21.09** (medium), **21.17** (strong); RMSE **25.35–25.49**.
+
+**Key takeaways:**
+- **Face blurring reliability (RQ1):** Only **52.4%** of annotated test faces reached the ≥ 90% coverage threshold, while **39.7%** were only partially covered and **7.9%** were completely missed (**47.6%** combined not fully covered).
+- **Impact on pedestrian counting (RQ2):** Face-localized Gaussian blurring had minimal impact on pretrained YOLO counting accuracy across blur strengths, leaving little blur-related degradation to recover. Fine-tuning on only four mostly daytime training sequences (with one sequence held out for validation) slightly worsened test error—likely due to limited scene diversity and overfitting when evaluated on the unseen nighttime scene (`MOT17-04-FRCNN`)—suggesting that pretrained YOLO can be used directly on face-blurred footage without fine-tuning.
