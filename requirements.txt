@@ -1,0 +1,10 @@
+huggingface_hub
+matplotlib
+numpy
+opencv-python
+pandas
+Pillow
+PyYAML
+torch
+tqdm
+ultralytics
