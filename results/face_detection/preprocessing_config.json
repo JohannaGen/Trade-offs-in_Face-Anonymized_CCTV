@@ -41,6 +41,6 @@
   "image_format": "png",
   "output_dir": "/content/data/MOT17_blurred",
   "source_frames": 5316,
-  "elapsed_seconds": 5066.905264325,
-  "opencv_version": "5.1.0"
+  "elapsed_seconds": 5395.273117249,
+  "opencv_version": "4.14.0"
 }

@@ -1,0 +1,7 @@
+{
+    "model": "yolo11n.pt",
+    "confidence_threshold": 0.25,
+    "iou_threshold": 0.7,
+    "image_size": 640,
+    "person_class_id": 0
+}

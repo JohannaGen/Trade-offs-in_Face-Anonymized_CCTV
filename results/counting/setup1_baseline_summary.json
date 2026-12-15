@@ -1,0 +1,21 @@
+{
+    "setup": "Setup 1 (Baseline)",
+    "blur_strength": "original",
+    "model": "yolo11n.pt",
+    "frames": 1575,
+    "mean_actual": 33.575873015873015,
+    "mean_predicted": 13.897142857142857,
+    "MAE": 20.08,
+    "RMSE": 24.032913938616606,
+    "elapsed_seconds": 233.27242150200073,
+    "FPS": 6.751762552379093,
+    "device": "cpu",
+    "GPU": null,
+    "software_versions": {
+        "torch": "2.14.1+cpu",
+        "ultralytics": "8.4.239",
+        "opencv": "4.14.0",
+        "numpy": "2.4.6",
+        "pandas": "2.2.3"
+    }
+}
