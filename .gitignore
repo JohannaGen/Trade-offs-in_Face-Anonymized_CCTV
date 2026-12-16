@@ -1,8 +1,13 @@
-# Data
-**/data
+# Generated data and models
+**/data/
+**/models/
+**/runs/
+**/face_detections.jsonl
 
-# Storage
-**/.DS_Store
+# System files
+.DS_Store
 
-# Local IDE settings
+# Local development settings
 .vscode/
+.ipynb_checkpoints/
+__pycache__/

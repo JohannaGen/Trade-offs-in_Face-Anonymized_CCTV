@@ -1,4 +1,5 @@
 huggingface_hub
+ipython
 matplotlib
 numpy
 opencv-python
